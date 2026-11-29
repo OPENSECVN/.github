@@ -6,7 +6,7 @@
 
 **Vì một Việt Nam an toàn trên không gian mạng.**
 
-OpenSec là dự án cộng đồng, phi lợi nhuận, giúp doanh nghiệp Việt Nam, nhất là doanh nghiệp vừa và nhỏ, **biết mình hở ở đâu trước kẻ tấn công** và tự khắc phục được. An ninh mạng không nên là đặc quyền của doanh nghiệp lớn.
+OpenSec là chương trình cộng đồng do Công ty Cổ phần HTI Group bảo trợ, không thu lợi nhuận, giúp doanh nghiệp Việt Nam, nhất là doanh nghiệp vừa và nhỏ, **biết mình hở ở đâu trước kẻ tấn công** và tự khắc phục được. An ninh mạng không nên là đặc quyền của doanh nghiệp lớn.
 
 ## Chúng tôi làm gì
 
@@ -26,8 +26,8 @@ Muốn đóng góp quy tắc phát hiện, script hay tài liệu? Hãy mở *is
 - Email: [baomat@opensec.vn](mailto:baomat@opensec.vn)
 - Báo cáo lỗ hổng bảo mật trong các dự án của OpenSec: gửi riêng tới baomat@opensec.vn, xin đừng mở issue công khai.
 
-Đơn vị chủ quản: Công ty Cổ phần HTI Group · MST 1801821169.
+Đơn vị bảo trợ và chủ quản: Công ty Cổ phần HTI Group · MST 1801821169.
 
 ---
 
-<sub>**English:** OpenSec.vn is a non-profit community project offering free, non-intrusive security reviews and open security knowledge for Vietnamese SMEs, and building a federated community SOC. Contact: baomat@opensec.vn.</sub>
+<sub>**English:** OpenSec.vn is a not-for-profit community programme sponsored by HTI Group Joint Stock Company, offering free, non-intrusive security reviews and open security knowledge for Vietnamese SMEs, and building a federated community SOC. Contact: baomat@opensec.vn.</sub>
