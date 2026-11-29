@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://opensec.vn"><img src="https://opensec.vn/assets/og/og-vi.png" alt="OpenSec.vn — rà soát an ninh mạng miễn phí cho doanh nghiệp Việt Nam" width="720"></a>
+  <a href="https://opensec.vn"><img src="https://opensec.vn/assets/og/og-vi.png" alt="OpenSec — rà soát an ninh mạng miễn phí cho doanh nghiệp Việt Nam" width="720"></a>
 </p>
 
-# OpenSec.vn
+# OpenSec
 
 **Vì một Việt Nam an toàn trên không gian mạng.**
 
@@ -30,4 +30,4 @@ Muốn đóng góp quy tắc phát hiện, script hay tài liệu? Hãy mở *is
 
 ---
 
-<sub>**English:** OpenSec.vn is a not-for-profit community programme sponsored by HTI Group Joint Stock Company, offering free, non-intrusive security reviews and open security knowledge for Vietnamese SMEs, and building a federated community SOC. Contact: baomat@opensec.vn.</sub>
+<sub>**English:** OpenSec is a not-for-profit community programme sponsored by HTI Group Joint Stock Company, offering free, non-intrusive security reviews and open security knowledge for Vietnamese SMEs, and building a federated community SOC. Contact: baomat@opensec.vn.</sub>
